@@ -1,0 +1,22 @@
+img {
+    width: 200px
+} 
+body {
+    text-align: center;
+    font-family: cursive;
+    background-color: burlywood;
+    color: cornsilk;
+    
+}
+button {
+    background-color:rgba(85, 60, 60, 0.635) ;
+    color: blanchedalmond;
+    font-size: large;
+    
+}
+p {
+    color: darkred;
+}
+ol {
+    text-align:left
+}
